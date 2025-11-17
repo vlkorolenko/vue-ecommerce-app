@@ -6,7 +6,7 @@
 
     <div class="row" v-for="p in cart.items" :key="p.id">
       <div class="col-md-2">
-        <img :src="p.images[0]" class="img-fluid" />
+        <img :src="p.images[0]" class="img-fluid"  alt="img"/>
       </div>
       <div class="col-md-10">
         <h4>{{ p.title }}</h4>

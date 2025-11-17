@@ -6,7 +6,7 @@
 
     <div v-if="store.product" class="row">
       <div class="col-md-6">
-        <img :src="store.product.images[0]" class="img-fluid" />
+        <img :src="store.product.images[0]" class="img-fluid"  alt="img"/>
       </div>
 
       <div class="col-md-6">
