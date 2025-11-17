@@ -66,8 +66,7 @@ const page = computed(() => {
 
 const isLast = computed(() => props.lastBatchSize < props.limit)
 
-// Покращена логіка: показувати пагінацію,
-// тільки якщо вона потрібна (є більше 1 сторінки)
+
 const show = computed(() => props.showAlways || page.value > 1 || !isLast.value)
 
 function goto(newPage: number) {

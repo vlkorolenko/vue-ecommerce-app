@@ -21,3 +21,4 @@
 import { useCartStore } from '../store/cartStore'
 const cart = useCartStore()
 </script>
+
