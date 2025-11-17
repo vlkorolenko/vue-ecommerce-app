@@ -19,5 +19,3 @@ import FooterComponent from "@/components/FooterComponent.vue";
 <style>
 
 </style>
-<script setup lang="ts">
-</script>
