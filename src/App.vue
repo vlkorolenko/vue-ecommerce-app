@@ -10,11 +10,14 @@
   </div>
 </template>
 
-<script setup>
+<script setup lang="ts">
 import NavbarComponent from "@/components/NavbarComponent.vue";
 import FooterComponent from "@/components/FooterComponent.vue";
 </script>
 
+
 <style>
-/* Можеш додати стилі або лишити порожнім */
+
 </style>
+<script setup lang="ts">
+</script>

@@ -1,6 +1,7 @@
 import { defineStore } from 'pinia'
 import { fetchProducts, fetchProductById } from '../api/products'
 import type { Product } from '../types/Product'
+import type {Filters} from "@/types/Filters.ts";
 
 export const useProductsStore = defineStore('products', {
   state: () => ({
@@ -11,7 +12,7 @@ export const useProductsStore = defineStore('products', {
   }),
 
   actions: {
-    async loadProducts(offset = 0, limit = 12, filters?: any) {
+    async loadProducts(offset = 0, limit = 12, filters?: Filters) {
       this.loading = true
       try {
         const { data } = await fetchProducts(offset, limit, filters)

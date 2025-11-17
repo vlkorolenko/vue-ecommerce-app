@@ -5,7 +5,7 @@
       :src="product.images[0]"
       class="card-img-top product-card-image"
       @error="onImageError"
-    />
+     alt="image"/>
     <div
       v-else
       class="card-img-top product-card-image d-flex align-items-center justify-content-center bg-light"

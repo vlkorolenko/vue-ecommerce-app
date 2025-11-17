@@ -110,8 +110,8 @@ const loadDataFromUrl = () => {
 
 // Функція, яку викликає кнопка "Застосувати"
 const applyFilters = () => {
-  const newQuery: any = {
-    page: '1' // Завжди скидаємо на першу сторінку при новій фільтрації
+  const newQuery: Record<string, string> = {
+    page: '1'
   }
 
   // Додаємо в URL тільки ті фільтри, які заповнені
